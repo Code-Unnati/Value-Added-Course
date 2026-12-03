@@ -1,0 +1,5 @@
+Student Name: Priya Sharma
+Roll Number: 2024CS101
+Department: Computer Science
+Semester: 4
+Lab: Cloud Storage on Microsoft Azure
